@@ -6,7 +6,7 @@ source: Google
 schools:
   - aci
 featured: true
-draft: true
+draft: false
 ---
 
 
