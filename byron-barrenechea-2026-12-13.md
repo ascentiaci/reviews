@@ -6,7 +6,7 @@ source: Google
 schools:
   - eci
 featured: true
-draft: true
+draft: false
 ---
 
 I had a wonderful experience going for a massage at their institute.  Rachel was the graduating student who was very professional and communicated well throughout. Thank you.
