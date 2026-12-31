@@ -6,7 +6,7 @@ source: Google
 schools:
   - eci
 featured: true
-draft: true
+draft: false
 ---
 
 ⭐⭐⭐⭐⭐
